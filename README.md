@@ -1,6 +1,7 @@
 # understandingBoxModelMarginPadding
 Understanding the Box model margins padding and borders
-https://docs.google.com/document/d/14kUjsvsrkW7J542uOZbV4iJudPRvaLtUTgqY41MKaHk/edit?tab=t.0#heading=h.rh8sqpu1gbio
+
+https://docs.google.com/document/d/1YLGRbHzygJMXpJFSxZtW54GX06jjOHa_8MwmIkD5_4g/edit?usp=sharing
 
 
 Activity: Understanding the Box Model, Margins, Padding, and Borders
@@ -10,23 +11,23 @@ This activity is designed to help learners solidify their understanding of the B
 Part 1: Conceptual Questions
 What is the Box Model in CSS?
 Describe the Box Model and how it helps determine the size of an element on a webpage.
-Answer:
+Answer: It stands for padding margin border width and height. Padding is the size between the content and its border. Border is the area between padding and margin. While margin is the area outside the border between other elements. WIdth and height is the size of the element
 
 Explain the difference between padding and margin.
-How does padding affect an element differently from the margin?
+How does padding affect an element differently from the margin? Padding is the space between the border and its content, so it will only space out whats inside the element while margin will space out whats beyond the border and between other elements. 
 Answer:
 
 How does the browser calculate the total size of an element?
 Consider the content size, padding, border, and margin. Write a formula that represents the total width and height of an element.
-Answer:
+Answer: Considers the box modeling with the box-sizing property. It will use content-box or border-box. content-box (default): The width and height properties only apply to the content area. Padding and border are added to this size, making the element larger than the specified width. border-box: The width and height properties include the content, padding, and border
 
 Where can you find the Box Model in the browser’s developer tools?
 Describe how to access the Box Model in the dev tools to inspect an element's size and spacing.
-Answer:
+Answer: Press ctrl + shift + c and the developers console shows up. It will then have it displayed under the elements tab. 
 
 Why is it important to understand the Box Model when designing a webpage?
 Explain how understanding the Box Model can help you control the layout and spacing of elements on a webpage.
-Answer:
+Answer: Screen size plays a big role in developing pages. If you can calculate how many pixels something takes up in ratio to the screen size then you can make the experience more responsive. For this reason percentage calculations are always good to use. 
 
 Part 2: Practical Task
 Now that you’ve reviewed the conceptual aspects, let’s put it into practice by building a small webpage and observing how the Box Model works.
@@ -141,16 +142,16 @@ Experiment by changing padding, margin, or border values and observe how the ove
 
 
 🔍 Reflection Questions:
-Which parts of your layout were most affected by changes in padding?
+Which parts of your layout were most affected by changes in padding? The content inside the div so the space between the <p>, <img>, <button> tags and the border
 
 
-How did changing the margin affect the spacing between cards?
+How did changing the margin affect the spacing between cards? It put space between each card
 
 
-Did increasing the border thickness impact the layout? How?
+Did increasing the border thickness impact the layout? How? Yes it increased the size between the border and margin.
 
 
-How does the Box Model help you design balanced, readable components?
+How does the Box Model help you design balanced, readable components? It helps you space out how each element is calculated when it comes to pixel design or percentage design. 
 
 
 
